@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUSEF ELSEDY|VISUAL ARTIST</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:38px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:#d6a96c;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    transition:0.4s;
+}
+
+nav ul li a:hover{
+    color:#d6a96c;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 8% 50px;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    width:700px;
+    height:700px;
+    background:#d6a96c18;
+    border-radius:50%;
+    filter:blur(120px);
+    top:-200px;
+    right:-150px;
+}
+
+.hero-text{
+    width:50%;
+    z-index:2;
+}
+
+.hero-text h3{
+    color:#d6a96c;
+    font-weight:400;
+    letter-spacing:4px;
+    margin-bottom:15px;
+}
+
+.hero-text h1{
+    font-size:85px;
+    line-height:1;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:20px;
+}
+
+.hero-text h1 span{
+    color:#d6a96c;
+}
+
+.hero-text p{
+    color:#cfcfcf;
+    line-height:1.9;
+    margin-bottom:35px;
+    max-width:600px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:15px 35px;
+    border-radius:40px;
+    text-decoration:none;
+    transition:0.4s;
+    font-size:15px;
+    font-weight:500;
+}
+
+.btn-main{
+    background:#d6a96c;
+    color:black;
+}
+
+.btn-main:hover{
+    background:white;
+    transform:translateY(-5px);
+}
+
+.btn-outline{
+    border:1px solid #d6a96c;
+    color:#d6a96c;
+}
+
+.btn-outline:hover{
+    background:#d6a96c;
+    color:black;
+    transform:translateY(-5px);
+}
+
+/* ================= HERO IMAGE ================= */
+
+.hero-image{
+    width:40%;
+    display:flex;
+    justify-content:center;
+    position:relative;
+    z-index:2;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:450px;
+    border-radius:30px;
+    object-fit:cover;
+    border:2px solid #d6a96c40;
+    box-shadow:0 0 40px rgba(214,169,108,0.15);
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    width:100%;
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    background:#141414;
+}
+
+.stat-box{
+    background:#1a1a1a;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.stat-box:hover{
+    transform:translateY(-10px);
+    background:#1f1f1f;
+}
+
+.stat-box h2{
+    font-size:45px;
+    color:#d6a96c;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    color:#bbb;
+}
+
+/* ================= PREVIEW GALLERY ================= */
+
+.preview-gallery{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title h2{
+    font-size:60px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#aaa;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.gallery-item{
+    overflow:hidden;
+    border-radius:20px;
+    position:relative;
+}
+
+.gallery-item img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.1);
+}
+
+/* ================= QUOTE ================= */
+
+.quote{
+    width:100%;
+    padding:120px 10%;
+    text-align:center;
+    background:#141414;
+}
+
+.quote h2{
+    font-size:55px;
+    font-family:'Cormorant Garamond',serif;
+    line-height:1.5;
+    color:#f1f1f1;
+}
+
+.quote span{
+    color:#d6a96c;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    padding:50px 8%;
+    text-align:center;
+    background:#0a0a0a;
+}
+
+footer h2{
+    font-size:35px;
+    margin-bottom:20px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.socials{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:#d6a96c;
+    transition:0.4s;
+}
+
+.socials a:hover{
+    color:white;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1000px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    gap:60px;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero-image{
+    width:100%;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.hero-text h1{
+    font-size:65px;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:700px){
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    gap:18px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-text h1{
+    font-size:50px;
+}
+
+.section-title h2{
+    font-size:45px;
+}
+
+.quote h2{
+    font-size:35px;
+}
+
+}
+.web{ font-size:35px;
+ margin-bottom:20px;
+ font-family:'Cormorant Garamond',serif;
+ color: #d6a96c;
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        <a href="https://mahmoud-samir-prog.github.io/Dragon2/"><span>CONSOLE.7ODA</span></a>
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="hire.html">Hire Me</a></li>
+    </ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h3>VISUAL ARTIST</h3>
+
+        <h1>
+            Yousef <span>Elsedy</span>
+        </h1>
+
+        <p>
+            أنا يوسف الصعيدي، رسّام وفنان تشكيلي أسعى إلى تحويل الأفكار
+            والمشاعر إلى أعمال فنية واقعية ومؤثرة. بدأت رحلتي مع الرسم
+            كتحدٍّ شخصي، حتى أصبح الفن جزءًا أساسيًا من هويتي وطريقتي
+            في التعبير عن نفسي.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="gallery.html" class="btn btn-main">
+                Explore Gallery
+            </a>
+
+            <a href="hire.html" class="btn btn-outline">
+                Hire Me
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <!-- ضع صورة الفنان هنا -->
+
+        <img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.43 PM.jpeg" alt="Yousef Elsedy">
+
+    </div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>20+</h2>
+        <p>Artworks</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>10+</h2>
+        <p>Client Reviews</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>100%</h2>
+        <p>Passion For Art</p>
+    </div>
+
+</section>
+
+<!-- ================= PREVIEW GALLERY ================= -->
+
+<section class="preview-gallery">
+
+    <div class="section-title">
+
+        <h2>Featured Artworks</h2>
+
+        <p>
+            A collection of realistic and emotional artistic creations.
+        </p>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.31 PM (1).jpeg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.32 PM.jpeg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.32 PM (1).jpeg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.31 PM (2).jpeg">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= QUOTE ================= -->
+
+<section class="quote">
+
+    <h2>
+        “Art is not what you see,
+        but what you make <span>others feel.</span>”
+    </h2>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h2>J🪐 elseady</h2>
+
+    <p>Visual Artist & Creative Painter</p>
+
+    <div class="socials">
+
+        <a href="https://www.instagram.com/_jo__yousef?utm_source=qr&igsh=MTI4M3lhbzIxaDZ1Zw==">
+            Instagram
+        </a>
+
+        <a href="https://www.tiktok.com/@_56elartista?_r=1&_t=ZS-96HIYHbtf1t">
+            TikTok
+        </a>
+
+    </div>
+    <div class="web">
+</footer>
+<a href="https://mahmoud-samir-prog.github.io/Dragon2/">
+<footer>
+  © 2026 Mahmoud Samir
+</footer>
+</a>
+</div>
+</body>
+</html>

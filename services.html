@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Services | Yousef Elsedy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+width:100%;
+padding:25px 8%;
+background:#111;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:38px;
+font-family:'Cormorant Garamond',serif;
+font-weight:700;
+}
+
+.logo span{
+color:#d6a96c;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#d6a96c;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:100px 8% 60px;
+}
+
+.hero h1{
+font-size:80px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:20px;
+}
+
+.hero h1 span{
+color:#d6a96c;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:#bdbdbd;
+line-height:2;
+}
+
+/* SERVICES */
+
+.services{
+padding:40px 8% 100px;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:#181818;
+padding:35px;
+border-radius:20px;
+border:1px solid #242424;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#d6a96c;
+}
+
+.icon{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.card h2{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card p{
+color:#bdbdbd;
+line-height:1.8;
+}
+
+/* CTA */
+
+.cta{
+padding:100px 8%;
+text-align:center;
+background:#141414;
+}
+
+.cta h2{
+font-size:55px;
+font-family:'Cormorant Garamond',serif;
+margin-bottom:20px;
+}
+
+.cta span{
+color:#d6a96c;
+}
+
+.cta a{
+display:inline-block;
+margin-top:20px;
+padding:15px 35px;
+background:#d6a96c;
+color:#111;
+text-decoration:none;
+border-radius:10px;
+font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a0a0a;
+padding:40px;
+text-align:center;
+}
+
+footer h2{
+font-family:'Cormorant Garamond',serif;
+margin-bottom:10px;
+}
+
+footer p{
+color:#999;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:50px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.cta h2{
+font-size:38px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">
+ID <span>Noor</span>
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="testimonials.html">Testimonials</a></li>
+<li><a href="hire.html">Hire Me</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>My <span>Services</span></h1>
+
+<p>
+Professional artistic services created with passion,
+precision and attention to every detail.
+</p>
+
+</section>
+
+<section class="services">
+
+<div class="services-grid">
+
+<div class="card">
+<div class="icon">✏️</div>
+<h2>Pencil Portraits</h2>
+<p>Realistic pencil portraits with detailed shading and professional finishing.</p>
+</div>
+
+<div class="card">
+<div class="icon">🖤</div>
+<h2>Charcoal Drawings</h2>
+<p>Powerful charcoal artwork with deep contrast and expressive details.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎨</div>
+<h2>Colored Artwork</h2>
+<p>Creative colored drawings using professional techniques and materials.</p>
+</div>
+
+<div class="card">
+<div class="icon">👤</div>
+<h2>Custom Portraits</h2>
+<p>Personalized portraits from your photos for yourself or loved ones.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎁</div>
+<h2>Gift Drawings</h2>
+<p>Unique handmade artistic gifts suitable for special occasions.</p>
+</div>
+
+<div class="card">
+<div class="icon">🐶</div>
+<h2>Pet Portraits</h2>
+<p>Beautiful artistic portraits of pets with realistic details.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>
+Let's Create Something <span>Amazing</span>
+</h2>
+
+<p>
+Interested in a custom artwork? Contact me today.
+</p>
+
+<a href="hire.html">
+Hire Me
+</a>
+
+</section>
+
+<footer>
+
+<h2>J🪐 elseady</h2><p>Visual Artist & Creative Painter</p>
+
+</footer>
+
+</body>
+</html>

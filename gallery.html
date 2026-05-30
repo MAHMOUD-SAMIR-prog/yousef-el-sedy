@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yousef Elsedy Gallery</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f0f0f;
+    font-family:'Poppins',sans-serif;
+    color:white;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    padding:25px 8%;
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:38px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+}
+
+.logo span{
+    color:#d6a96c;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.4s;
+}
+
+nav ul li a:hover{
+    color:#d6a96c;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width:100%;
+    padding:120px 8%;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:80px;
+    margin-bottom:20px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.hero h1 span{
+    color:#d6a96c;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#bdbdbd;
+    line-height:2;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+    width:100%;
+    padding:20px 8% 100px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* ================= CARD ================= */
+
+.art-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+    background:#181818;
+    transition:0.5s;
+    border:1px solid #222;
+}
+
+.art-card:hover{
+    transform:translateY(-10px);
+    border-color:#d6a96c;
+}
+
+.art-card img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.art-card:hover img{
+    transform:scale(1.08);
+}
+
+/* ================= OVERLAY ================= */
+
+.overlay{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:25px;
+    background:linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+}
+
+.overlay h2{
+    font-size:28px;
+    margin-bottom:10px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.overlay p{
+    color:#d6a96c;
+    font-size:14px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    width:100%;
+    padding:50px 8%;
+    text-align:center;
+    background:#0a0a0a;
+}
+
+footer h2{
+    font-size:35px;
+    margin-bottom:10px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+footer p{
+    color:#aaa;
+    margin-bottom:20px;
+}
+
+.socials{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:#d6a96c;
+    transition:0.4s;
+}
+
+.socials a:hover{
+    color:white;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:50px;
+}
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        ID <span>Noor</span>
+    </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Hire Me</a></li>
+    </ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h1>My <span>Gallery</span></h1>
+
+    <p>
+        مجموعة من الأعمال الفنية الواقعية التي تعكس
+        المشاعر والتفاصيل الدقيقة باستخدام الفحم والرصاص
+        بأسلوب احترافي ومميز.
+    </p>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section class="gallery">
+
+<div class="gallery-grid"><!-- 1 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.29 PM (1).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 01</h2>
+<p>Realistic Portrait</p>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.29 PM (2).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 02</h2>
+<p>Charcoal Drawing</p>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.29 PM (3).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 03</h2>
+<p>Pencil Art</p>
+</div>
+</div>
+
+<!-- 4 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.29 PM.jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 04</h2>
+<p>Sketch Design</p>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.30 PM (1).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 05</h2>
+<p>Portrait Art</p>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.30 PM.jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 06</h2>
+<p>Creative Drawing</p>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="art-card">
+<img src="C:/Users/Mahmoud samir/OneDrive/Desktop/pro/01/joe/img/WhatsApp Image 2026-05-12 at 1.23.31 PM (1).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 07</h2>
+<p>Realistic Sketch</p>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.31 PM (2).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 08</h2>
+<p>Charcoal Portrait</p>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.31 PM.jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 09</h2>
+<p>Fine Details</p>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.32 PM (1).jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 10</h2>
+<p>Visual Art</p>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="art-card">
+<img src="C:\Users\Mahmoud samir\OneDrive\Desktop\pro\01\joe\img\WhatsApp Image 2026-05-12 at 1.23.32 PM.jpeg" alt="">
+<div class="overlay">
+<h2>Artwork 11</h2>
+<p>Classic Drawing</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>J🪐 elseady</h2>
+
+<p>Visual Artist & Creative Painter</p>
+
+<div class="socials">
+
+<a href="https://www.instagram.com/_jo__yousef">
+Instagram
+</a>
+
+<a href="https://www.tiktok.com/@_56elartista">
+TikTok
+</a>
+
+</div>
+
+</footer>
+
+</body>
+</html>

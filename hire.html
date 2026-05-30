@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hire Me | Yousef Elsedy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111;
+}
+
+.logo{
+    font-size:38px;
+    font-family:'Cormorant Garamond',serif;
+    font-weight:700;
+}
+
+.logo span{
+    color:#d6a96c;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d6a96c;
+}
+
+/* ================= HIRE SECTION ================= */
+
+section{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 8%;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.left h1{
+    font-size:70px;
+    font-family:'Cormorant Garamond',serif;
+    margin-bottom:20px;
+}
+
+.left h1 span{
+    color:#d6a96c;
+}
+
+.left p{
+    color:#bdbdbd;
+    line-height:2;
+    margin-bottom:25px;
+}
+
+.info p{
+    margin-bottom:12px;
+}
+
+/* ================= FORM ================= */
+
+.right{
+    background:#181818;
+    padding:40px;
+    border-radius:20px;
+    border:1px solid #2b2b2b;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    background:#111;
+    color:white;
+    border:1px solid #333;
+    border-radius:10px;
+    outline:none;
+}
+
+textarea{
+    resize:none;
+    height:180px;
+}
+
+button{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    background:#d6a96c;
+    color:#111;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(214,169,108,.35);
+}
+
+/* ================= SOCIAL ================= */
+
+.socials{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:#d6a96c;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+.left h1{
+    font-size:50px;
+}
+
+nav{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<div class="logo">
+ID <span>Noor</span>
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="testimonials.html">Testimonials</a></li>
+<li><a href="hire.html">Hire Me</a></li>
+</ul>
+
+</nav>
+
+<!-- ================= HIRE ME ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="left">
+
+<h1>Hire <span>Me</span></h1>
+
+<p>
+Looking for a custom portrait, charcoal drawing,
+pencil artwork, or a unique artistic piece?
+Feel free to contact me and let's create something amazing together.
+</p>
+
+<div class="info">
+
+<p><strong>Artist:</strong> Yousef Elsedy</p>
+
+<p><strong>Nickname:</strong> J🪐 elseady</p>
+
+<p><strong>Response Time:</strong> Within 24 Hours</p>
+
+<p><strong>Available For:</strong> Portraits, Pencil Drawings, Charcoal Art, Custom Artwork</p>
+
+</div>
+
+<div class="socials">
+
+<a href="https://www.instagram.com/_jo__yousef" target="_blank">
+Instagram
+</a>
+
+<a href="https://www.tiktok.com/@_56elartista" target="_blank">
+TikTok
+</a>
+
+</div>
+
+</div>
+
+<!-- ================= FORM ================= -->
+
+<div class="right">
+
+<form id="hireForm"><input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<input type="text" id="artwork" placeholder="Artwork Type" required>
+
+<textarea id="details" placeholder="Describe your request..." required></textarea>
+
+<button type="submit">
+Send Request via WhatsApp
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+document.getElementById("hireForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let artwork = document.getElementById("artwork").value;
+let details = document.getElementById("details").value;
+
+let message =
+🎨 NEW ARTWORK REQUEST
+
+👤 Name: ${name}
+
+📧 Email: ${email}
+
+🖼️ Artwork Type: ${artwork}
+
+📝 Request Details:
+${details}
+
+━━━━━━━━━━━━━━━
+
+Sent From:
+Yousef Elsedy Portfolio
+
+Artist:
+J🪐 elseady;
+
+let url =
+https://wa.me/201023151728?text=${encodeURIComponent(message)};
+
+window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
+
+
